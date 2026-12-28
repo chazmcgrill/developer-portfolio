@@ -39,8 +39,8 @@
         "typescript": "npm:@typescript/typescript6@^6.0.2"
     },
     "engines": {
-        "npm": ">=10.0.0",
-        "node": ">=22.0.0"
+        "npm": ">=11.0.0",
+        "node": ">=26.0.0"
     },
     "overrides": {
         "@types/react": "19.3.4",
